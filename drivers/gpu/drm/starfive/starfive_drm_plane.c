@@ -162,7 +162,7 @@ static int starfive_plane_atomic_async_check(struct drm_plane *plane,
 	//  crtc_state = new_plane_state->crtc->state;
 
 	if (state)
-		crtc_state = drm_atomic_get_existing_crtc_state(state,
+		crtc_state = drm_atomic_get_new_crtc_state(state,
 								new_plane_state->crtc);
 	else /* Special case for asynchronous cursor updates. */
 		//crtc_state = plane->crtc->state;
