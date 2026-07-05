@@ -613,7 +613,7 @@
 			reg = <0x0 0x10200000 0x0 0x10000>;
 			clocks = <&syscrg JH7110_SYSCLK_USB_125M>,
 				 <&stgcrg JH7110_STGCLK_USB0_APP_125>;
-			clock-names = "125m", "app_125m";
+			clock-names = "usb_125m", "usb0_app_125";
 			#phy-cells = <0>;
 		};
 

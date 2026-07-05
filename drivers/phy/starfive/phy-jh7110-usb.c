@@ -123,12 +123,12 @@ static int jh7110_usb_phy_probe(struct platform_device *pdev)
 	if (!phy)
 		return -ENOMEM;
 
-	phy->usb_125m_clk = devm_clk_get(dev, "125m");
+	phy->usb_125m_clk = devm_clk_get(dev, "usb_125m");
 	if (IS_ERR(phy->usb_125m_clk))
 		return dev_err_probe(dev, PTR_ERR(phy->usb_125m_clk),
 			"Failed to get 125m clock\n");
 
-	phy->app_125m = devm_clk_get(dev, "app_125m");
+	phy->app_125m = devm_clk_get(dev, "usb0_app_125");
 	if (IS_ERR(phy->app_125m))
 		return dev_err_probe(dev, PTR_ERR(phy->app_125m),
 			"Failed to get app 125m clock\n");
