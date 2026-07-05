@@ -51,6 +51,7 @@
 	mmc-hs200-1_8v;
 	vmmc-supply = <&vcc_3v3>;
 	vqmmc-supply = <&emmc_vdd>;
+	compatible = "starfive,jh7110-mmc";
 };
 
 &mmc0_pins {
@@ -69,6 +70,7 @@
 &mmc1 {
 	cd-gpios = <&sysgpio 41 GPIO_ACTIVE_LOW>;
 	disable-wp;
+	compatible = "starfive,jh7110-mmc";
 };
 
 &pcie1 {
